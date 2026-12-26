@@ -1,6 +1,6 @@
 <img src="banner.svg" alt="Lutfi Salim. R&amp;D that ships." width="100%">
 
-I'm an R&D Manager in Jakarta. I turn early ideas into working prototypes, using generative AI to get from question to first version. I came to R&D from client relationships and contract negotiation, so I start with what people need.
+I'm an R&D Manager. I turn early ideas into working prototypes, to get from question to first version. I came to R&D from client relationships, so I start with what people need.
 
 ## Featured: Cup Thermal Lab
 
