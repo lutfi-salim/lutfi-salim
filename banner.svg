@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="t">
+  <title id="t">Lutfi Salim. R&amp;D that ships.</title>
+  <rect width="1200" height="320" rx="20" fill="#14213D"/>
+  <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+    <text x="64" y="158" font-size="92" font-weight="700" letter-spacing="-2" fill="#FFFFFF">Lutfi Salim</text>
+    <text x="68" y="230" font-size="44" fill="#F5B83D">R&amp;D that ships</text>
+  </g>
+  <path d="M906 64h200a28 28 0 0 1 28 28v112a28 28 0 0 1-28 28H978l-46 40v-40h-26a28 28 0 0 1-28-28V92a28 28 0 0 1 28-28z" fill="#F5B83D"/>
+  <g fill="none" stroke="#14213D" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M962 112l-36 36 36 36M1050 112l36 36-36 36M1020 104l-28 88"/>
+  </g>
+</svg>

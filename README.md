@@ -1,16 +1,18 @@
-👋 Hi, **LUTFI** is here! <p>
-**Business Relationship Professional**
-______________________________________________________________________________________________________________________
+<img src="banner.svg" alt="Lutfi Salim. R&amp;D that ships." width="100%">
 
-Hi there! a seasoned Business Relationship Professional with a passion for fostering strong partnerships and driving business growth. I've honed my skills in client relationship management, contract negotiation, stakeholder engagement.<p>
+I'm an R&D Manager in Jakarta. I turn early ideas into working prototypes, using generative AI to get from question to first version. I came to R&D from client relationships and contract negotiation, so I start with what people need.
 
-Now, we are in the situation where Generative AI is useful for streamlining business matters. 
-Therefore, I'm drawn to explore the potential of Generative AI and its transformative impact on various industries.
+## Featured: Cup Thermal Lab
 
+**[Cup Thermal Lab](https://github.com/lutfi-salim/cup-thermal-lab)** shows how hot a paper cup gets in your hand, and how much a double or ripple wall helps. It solves the heat equation through each layer of the cup wall in the browser, and can be calibrated with your own temperature readings. **[Try it live](https://lutfi-salim.github.io/cup-thermal-lab/)**
 
+## AI prototypes
 
+- **[WebChat](https://github.com/lutfi-salim/WebChat)** answers questions about any web page you give it. Built with LangChain, Groq, FAISS, and Streamlit.
+- **[IDX stock chatbot](https://github.com/lutfi-salim/chatBots_idxStock)** answers plain-language questions about the Indonesian stock market, using data from the Sectors API. Built with LangChain and Llama 3.
 
-<!---
-lutfilaili/lutfilaili is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Data and machine learning
+
+- **[Product sentiment](https://github.com/lutfi-salim/prod_sentiment)** sorts product reviews into positive and negative. Built with scikit-learn and Streamlit.
+- **[IDX overview](https://github.com/lutfi-salim/idx_overview)** charts prices, revenue, and earnings of Indonesian listed companies. Built with pandas and Altair.
+- **[Bee predictor](https://github.com/lutfi-salim/bee_predictor)** tells honey bees from bumble bees in photos, using a convolutional neural network.
